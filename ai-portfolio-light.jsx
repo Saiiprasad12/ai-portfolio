@@ -368,7 +368,7 @@ export default function Portfolio() {
             display: "flex", alignItems: "center", justifyContent: "center",
             fontSize: "40px",
           }}>
-            👨‍💻
+            🧠
           </div>
         </div>
 

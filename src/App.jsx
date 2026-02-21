@@ -347,12 +347,12 @@ export default function Portfolio() {
               color: "#111827",
               marginBottom: "16px",
             }}>
-              AI Engineer &<br />
+              AI Engineer <br />
               <span style={{
                 background: "linear-gradient(135deg, #0EA5E9, #8B5CF6)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
-              }}>ML Practitioner</span>
+              }}></span>
             </h1>
             <p style={{ fontSize: "16px", color: "#6B7280", lineHeight: "1.7", maxWidth: "480px" }}>
               I design and ship production-ready AI systems — from data pipelines to deployed models and polished user interfaces.
@@ -360,16 +360,16 @@ export default function Portfolio() {
           </div>
 
           {/* Avatar placeholder */}
-          <div style={{
-            width: "120px", height: "120px", borderRadius: "50%",
-            background: "linear-gradient(135deg, #DBEAFE, #EDE9FE)",
-            border: "3px solid #fff",
-            boxShadow: "0 4px 24px rgba(139,92,246,0.15)",
-            display: "flex", alignItems: "center", justifyContent: "center",
-            fontSize: "40px",
-          }}>
-            👨‍💻
-          </div>
+          <img 
+            src="/dp.jpg" 
+            alt="Profile" 
+            style={{
+              width: "120px", height: "120px", borderRadius: "50%",
+              border: "3px solid #fff",
+              boxShadow: "0 4px 24px rgba(139,92,246,0.15)",
+              objectFit: "cover",
+            }}
+          />
         </div>
 
         {/* Stats */}
